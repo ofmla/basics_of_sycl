@@ -6,7 +6,7 @@ From: ubuntu:22.04
 
 # CUDA compiler
   apt-get update \
-  && apt-get install -y build-essential vim lsb-release wget curl software-properties-common gnupg \
+  && apt-get install -y build-essential vim lsb-release wget curl software-properties-common cmake gnupg \
   && wget -q -O cuda-keyring.deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.0-1_all.deb \
   && dpkg -i cuda-keyring.deb && rm cuda-keyring.deb \
   && apt-get -y update \
